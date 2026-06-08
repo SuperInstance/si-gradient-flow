@@ -1,0 +1,6 @@
+[package]
+name = "si-gradient-flow"
+version = "0.1.0"
+edition = "2021"
+description = "Gradient flows on agent state spaces with conservation constraints"
+license = "MIT"
